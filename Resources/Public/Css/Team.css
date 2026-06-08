@@ -1,0 +1,131 @@
+.msteam-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.msteam__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.msteam__item {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: box-shadow .15s ease-in-out;
+}
+
+.msteam__item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+.msteam__link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.msteam__image {
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+.msteam__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.msteam__body {
+    padding: 12px 16px 16px;
+}
+
+.msteam__name {
+    margin: 0 0 4px;
+    font-size: 1.05em;
+}
+
+.msteam__position {
+    margin: 0;
+    color: #666;
+    font-size: .9em;
+}
+
+.msteam__category {
+    margin: 24px 0 12px;
+    font-size: 1.1em;
+}
+
+.msteam__empty {
+    color: #666;
+}
+
+.msteam__detail {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.msteam__detail-header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.msteam__detail-image {
+    max-width: 240px;
+    border-radius: 6px;
+}
+
+.msteam__detail-heading {
+    flex: 1 1 240px;
+}
+
+.msteam__detail-name {
+    margin: 0 0 4px;
+}
+
+.msteam__detail-position {
+    margin: 0;
+    color: #666;
+}
+
+.msteam__detail-about {
+    margin-bottom: 24px;
+}
+
+.msteam__contact {
+    list-style: none;
+    margin: 0 0 24px;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+}
+
+.msteam__contact-item {
+    font-size: .95em;
+}
+
+.msteam__detail-gallery {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.msteam__detail-gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}

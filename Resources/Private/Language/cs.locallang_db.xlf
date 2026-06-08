@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="cs" datatype="plaintext" original="EXT:ms_team/Resources/Private/Language/locallang_db.xlf">
+		<body>
+			<trans-unit id="tx_msteam_domain_model_member">
+				<source>Team member</source>
+				<target>Člen týmu</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.first_name">
+				<source>First name</source>
+				<target>Jméno</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.last_name">
+				<source>Last name</source>
+				<target>Příjmení</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.position">
+				<source>Position</source>
+				<target>Pozice</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.about">
+				<source>About</source>
+				<target>O mně</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.email">
+				<source>Email</source>
+				<target>E-mail</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.phone">
+				<source>Phone</source>
+				<target>Telefon</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.linked_in_url">
+				<source>LinkedIn URL</source>
+				<target>LinkedIn URL</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.website_url">
+				<source>Website URL</source>
+				<target>URL webu</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.images">
+				<source>Images</source>
+				<target>Obrázky</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.top">
+				<source>Top</source>
+				<target>Top</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.tab_contact">
+				<source>Contact</source>
+				<target>Kontakt</target>
+			</trans-unit>
+			<trans-unit id="tx_msteam_domain_model_member.tab_media">
+				<source>Media</source>
+				<target>Média</target>
+			</trans-unit>
+			<trans-unit id="flexform.sheet_general">
+				<source>General</source>
+				<target>Obecné</target>
+			</trans-unit>
+			<trans-unit id="flexform.show_only_top">
+				<source>Show only top members</source>
+				<target>Zobrazit pouze top členy</target>
+			</trans-unit>
+			<trans-unit id="flexform.ordering">
+				<source>Member ordering</source>
+				<target>Řazení členů</target>
+			</trans-unit>
+			<trans-unit id="flexform.ordering.top_sorting">
+				<source>By sorting, top on top</source>
+				<target>Dle pořadí, top nahoře</target>
+			</trans-unit>
+			<trans-unit id="flexform.ordering.sorting">
+				<source>By sorting</source>
+				<target>Dle pořadí</target>
+			</trans-unit>
+			<trans-unit id="flexform.ordering.uid">
+				<source>By UID</source>
+				<target>Dle UID</target>
+			</trans-unit>
+			<trans-unit id="flexform.ordering.alphabetically">
+				<source>Alphabetically</source>
+				<target>Abecedně</target>
+			</trans-unit>
+			<trans-unit id="flexform.template_layout">
+				<source>Template layout</source>
+				<target>Rozvržení šablony</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

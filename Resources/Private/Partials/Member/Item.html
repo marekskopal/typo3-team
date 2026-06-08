@@ -1,0 +1,15 @@
+<li class="msteam__item">
+    <f:link.action class="msteam__link" action="show" arguments="{member: member}">
+        <f:if condition="{member.imageMain}">
+            <div class="msteam__image">
+                <f:image image="{member.imageMain}" alt="{member.fullName}" maxWidth="320" cropVariant="default" />
+            </div>
+        </f:if>
+        <div class="msteam__body">
+            <h3 class="msteam__name">{member.fullName}</h3>
+            <f:if condition="{member.position}">
+                <p class="msteam__position">{member.position}</p>
+            </f:if>
+        </div>
+    </f:link.action>
+</li>

@@ -1,0 +1,20 @@
+plugin.tx_msteam_team {
+    view {
+        templateRootPaths {
+            0 = EXT:ms_team/Resources/Private/Templates/
+            1 = {$plugin.tx_msteam_team.view.templateRootPath}
+        }
+
+        partialRootPaths {
+            0 = EXT:ms_team/Resources/Private/Partials/
+            1 = {$plugin.tx_msteam_team.view.partialRootPath}
+        }
+
+        layoutRootPaths {
+            0 = EXT:ms_team/Resources/Private/Layouts/
+            1 = {$plugin.tx_msteam_team.view.layoutRootPath}
+        }
+    }
+}
+
+page.includeCSS.msteam = EXT:ms_team/Resources/Public/Css/Team.css

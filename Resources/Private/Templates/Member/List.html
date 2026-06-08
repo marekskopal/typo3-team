@@ -1,0 +1,25 @@
+<f:layout name="Default" />
+
+<f:section name="Main">
+    <f:if condition="{members}">
+        <f:then>
+            <f:groupedFor each="{members}" as="categoryMembers" groupBy="primaryCategory.uid" groupKey="categoryUid">
+                <f:for each="{categoryMembers}" as="member" iteration="iter">
+                    <f:if condition="{iter.isFirst}">
+                        <f:if condition="{member.primaryCategory}">
+                            <h3 class="msteam__category">{member.primaryCategory.title}</h3>
+                        </f:if>
+                    </f:if>
+                </f:for>
+                <ul class="msteam__list">
+                    <f:for each="{categoryMembers}" as="member">
+                        <f:render partial="Member/Item" arguments="{member: member}" />
+                    </f:for>
+                </ul>
+            </f:groupedFor>
+        </f:then>
+        <f:else>
+            <p class="msteam__empty"><f:translate key="plugin.team.empty" /></p>
+        </f:else>
+    </f:if>
+</f:section>

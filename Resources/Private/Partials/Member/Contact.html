@@ -1,0 +1,24 @@
+<f:if condition="{member.email} || {member.phone} || {member.linkedInUrl} || {member.websiteUrl}">
+    <ul class="msteam__contact">
+        <f:if condition="{member.email}">
+            <li class="msteam__contact-item msteam__contact-item--email">
+                <a href="mailto:{member.email}">{member.email}</a>
+            </li>
+        </f:if>
+        <f:if condition="{member.phone}">
+            <li class="msteam__contact-item msteam__contact-item--phone">
+                <a href="tel:{member.phone}">{member.phone}</a>
+            </li>
+        </f:if>
+        <f:if condition="{member.linkedInUrl}">
+            <li class="msteam__contact-item msteam__contact-item--linkedin">
+                <a href="{member.linkedInUrl}" target="_blank" rel="noopener noreferrer"><f:translate key="member.linked_in" /></a>
+            </li>
+        </f:if>
+        <f:if condition="{member.websiteUrl}">
+            <li class="msteam__contact-item msteam__contact-item--website">
+                <a href="{member.websiteUrl}" target="_blank" rel="noopener noreferrer"><f:translate key="member.website" /></a>
+            </li>
+        </f:if>
+    </ul>
+</f:if>

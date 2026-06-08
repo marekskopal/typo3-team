@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:ms_team/Resources/Private/Language/locallang.xlf">
+		<body>
+			<trans-unit id="plugin.team.empty">
+				<source>No team members found.</source>
+				<target>Keine Teammitglieder gefunden.</target>
+			</trans-unit>
+			<trans-unit id="member.linked_in">
+				<source>LinkedIn</source>
+				<target>LinkedIn</target>
+			</trans-unit>
+			<trans-unit id="member.website">
+				<source>Website</source>
+				<target>Webseite</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

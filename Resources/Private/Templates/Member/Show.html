@@ -1,0 +1,37 @@
+<f:layout name="Default" />
+
+<f:section name="Main">
+    <article class="msteam__detail">
+        <header class="msteam__detail-header">
+            <f:if condition="{member.imageMain}">
+                <f:image image="{member.imageMain}" class="msteam__detail-image" alt="{member.fullName}" maxWidth="480" />
+            </f:if>
+            <div class="msteam__detail-heading">
+                <h1 class="msteam__detail-name">{member.fullName}</h1>
+                <f:if condition="{member.position}">
+                    <p class="msteam__detail-position">{member.position}</p>
+                </f:if>
+            </div>
+        </header>
+
+        <f:if condition="{member.about}">
+            <div class="msteam__detail-about">
+                <f:format.html>{member.about}</f:format.html>
+            </div>
+        </f:if>
+
+        <f:render partial="Member/Contact" arguments="{member: member}" />
+
+        <f:if condition="{member.images.count} > 1">
+            <ul class="msteam__detail-gallery">
+                <f:for each="{member.images}" as="image" iteration="iter">
+                    <f:if condition="!{iter.isFirst}">
+                        <li>
+                            <f:image image="{image}" alt="{member.fullName}" maxWidth="320" />
+                        </li>
+                    </f:if>
+                </f:for>
+            </ul>
+        </f:if>
+    </article>
+</f:section>

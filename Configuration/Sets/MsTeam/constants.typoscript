@@ -1,0 +1,7 @@
+plugin.tx_msteam_team {
+    view {
+        templateRootPath =
+        partialRootPath =
+        layoutRootPath =
+    }
+}
