@@ -1,7 +1,7 @@
 {
     "name": "marekskopal/typo3-team",
     "type": "typo3-cms-extension",
-    "description": "Team members list plugin for TYPO3 CMS",
+    "description": "Team - Team members list plugin for TYPO3 CMS",
     "keywords": [
         "TYPO3",
         "team",
@@ -46,7 +46,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "ms_team"
+            "extension-key": "ms_team",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     },
     "config": {
