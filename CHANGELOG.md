@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format is based on 
 
 ## [Unreleased]
 
+## [1.0.1] — 2026-12-13
+
+### Added
+- TYPO3 v14 extension metadata in `composer.json`: the description now starts with the extension title (`Team - …`), which TYPO3 v14 shows as the extension title, and `extra.typo3/cms` declares `version` and `Package.providesPackages`, which take over from `ext_emconf.php` (deprecated in TYPO3 v14.2).
+
+### Changed
+- CI aligned with typo3-mcp-server: PHPStan runs against each supported PHP version and both TYPO3 13.4 and 14.3, and a new `composer audit` job fails the build on published security advisories; PHPUnit runs as a PHP × TYPO3 matrix with a coverage summary.
+- Development dependencies updated (PHPStan ^2.4, PHPUnit ^12.5, phpstan/phpstan-phpunit ^2.1, phpstan/phpstan-strict-rules ^2.1, shipmonk/phpstan-rules ^4.4, slevomat/coding-standard ^8.32, phpstan/extension-installer ^1.4).
+
+### Security
+- Minimum TYPO3 version raised from 13.4.24 / 14.3.0 to 13.4.40 / 14.3.12. Older releases are affected by published TYPO3 security advisories (latest batch 2026-11-17, e.g. CVE-2026-125161).
+
 ## [1.0.0] — 2026-06-08
 
 Initial release.
@@ -21,5 +33,6 @@ Initial release.
 - Unit tests for the `Member` domain model.
 - Tooling: PHPStan at `level: max` with bleedingEdge + shipmonk rules; PHPCS using the shared `ruleset.xml` (PSR-12 + Slevomat); PHPUnit; GitHub Actions CI matrix (PHPStan on PHP 8.3/8.4, PHPCS on PHP 8.3, tests against TYPO3 13.4 and 14.3).
 
-[Unreleased]: https://github.com/marekskopal/typo3-team/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/marekskopal/typo3-team/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/marekskopal/typo3-team/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/marekskopal/typo3-team/releases/tag/v1.0.0
